@@ -4,7 +4,7 @@ services:
   # but those now resolve to Cloudflare, so HTTP-01 for them cannot reach this
   # box, and certbot fails the whole certificate if any name in it fails.
   swag:
-    image: lscr.io/linuxserver/swag:latest
+    image: lscr.io/linuxserver/swag:5.12.1-ls512
     container_name: swag
     cap_add:
       - NET_ADMIN
